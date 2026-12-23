@@ -1,0 +1,34 @@
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,Arial,sans-serif;background:#091426;color:#fff;line-height:1.8}
+img{max-width:100%;height:auto;display:block}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:#091426f2;padding:12px 6%;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;border-bottom:1px solid #26364b}
+.logo{font-size:25px;font-weight:800;color:#e6bd69;letter-spacing:2px;text-decoration:none;direction:ltr}
+nav{display:flex;gap:18px}
+nav a{color:#fff;text-decoration:none;padding:6px 0}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(140deg,#14305a,#091426)}
+.hero h1{font-size:clamp(28px,7vw,44px);color:#e6bd69;line-height:1.4}
+.hero p{color:#c4ccda;font-size:17px;margin-top:10px}
+.btn{display:inline-block;background:#d8ad58;color:#101b2d;padding:12px 26px;border-radius:10px;text-decoration:none;font-weight:700;margin-top:18px}
+.btn.alt{background:transparent;color:#e6bd69;border:1px solid #d8ad58}
+.btn.off{background:#34445b;color:#c4ccda}
+section{padding:44px 6%;max-width:960px;margin:auto;scroll-margin-top:70px}
+h2{text-align:center;color:#e6bd69;font-size:26px;margin-bottom:24px}
+.card{background:#14243b;border:1px solid #34445b;border-radius:16px;padding:24px;max-width:430px;margin:auto;text-align:center}
+.card img{max-width:250px;margin:0 auto 18px;border-radius:10px;box-shadow:0 8px 25px #0008}
+.card h3{font-size:23px;color:#f0cf8b}
+.card p,.center{color:#c4ccda;margin:10px auto;text-align:center;max-width:650px}
+.tag{color:#e6bd69;font-size:14px}
+.promo img{max-width:420px;width:100%;margin:auto;border-radius:16px}
+.covers{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:auto}
+.covers figure{text-align:center;color:#c4ccda;font-size:14px}
+.covers img{border-radius:8px;box-shadow:0 8px 25px #0008;margin-bottom:8px}
+.list{list-style:none;max-width:560px;margin:auto}
+.list li{background:#14243b;border:1px solid #34445b;border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.steps{max-width:560px;margin:auto;padding-right:22px;color:#c4ccda}
+#intro-images img{max-width:620px;width:100%;margin:0 auto 16px;border-radius:8px}
+#order{text-align:center}
+#order .btn{margin-inline:6px}
+footer{text-align:center;padding:25px;background:#060e1b;color:#9ba8ba;font-size:13px}

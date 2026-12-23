@@ -1,65 +1,58 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NEXORA | Read. Learn. Grow.</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#091426;color:#fff;line-height:1.8}
-header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #26364b}
-.logo{font-size:27px;font-weight:bold;color:#e6bd69;letter-spacing:2px}
-header a{color:#fff;text-decoration:none}
-.hero{text-align:center;padding:75px 20px 65px;background:linear-gradient(140deg,#102542,#091426)}
-.hero h1{font-size:38px;color:#e6bd69;margin-bottom:12px}
-.hero p{color:#c4ccda;font-size:17px}
-.btn{display:inline-block;background:#d8ad58;color:#101b2d;padding:12px 27px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:22px}
-section{padding:50px 7%}
-h2{text-align:center;color:#e6bd69;font-size:27px;margin-bottom:30px}
-.product{background:#14243b;border:1px solid #34445b;border-radius:16px;padding:25px;max-width:430px;margin:auto;text-align:center}
-.book-cover{width:100%;max-width:250px;height:auto;border-radius:10px;display:block;margin:0 auto 20px;box-shadow:0 8px 25px #0008}
-.product h3{font-size:23px;color:#f0cf8b}
-.product p{color:#c4ccda;margin:12px 0}
-.tag{color:#e6bd69;font-size:13px}
-.about{text-align:center;color:#c4ccda;max-width:650px;margin:auto}
-footer{text-align:center;padding:25px;background:#060e1b;color:#9ba8ba;font-size:13px}
-</style>
+<meta name="description" content="كتب رقمية تساعدك على التعلم والتطور.">
+<meta name="theme-color" content="#091426">
+<meta property="og:title" content="NEXORA | Read. Learn. Grow.">
+<meta property="og:description" content="كتب رقمية تساعدك على التعلم والتطور.">
+<meta property="og:image" content="https://moumende881-ship-it.github.io/NEXORA/instagram.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-<div class="logo">NEXORA.</div>
-<a href="#products">الكتب</a>
+<a class="logo" href="index.html">NEXORA.</a>
+<nav><a href="index.html#products">الكتب</a><a href="index.html#about">من نحن</a><a href="index.html#contact">تواصل</a></nav>
 </header>
+<main>
 <div class="hero">
 <h1>مرحباً بك في NEXORA</h1>
 <p>اكتشف كتباً رقمية تساعدك على التعلم والتطور.</p>
-<p class="tag">READ. LEARN. GROW.</p>
+<p class="tag" dir="ltr">READ. LEARN. GROW.</p>
 <a class="btn" href="#products">اكتشف منتجاتنا</a>
 </div>
 <section id="products">
 <h2>منتجاتنا الرقمية</h2>
-<div class="product">
-<img class="book-cover" src="Caver%20front.png" alt="غلاف كتاب خطوة نحو الأفضل">
+<div class="card">
+<a href="book.html"><img src="cover-front.png" width="2382" height="3369" alt="غلاف كتاب خطوة نحو الأفضل"></a>
 <h3>خطوة نحو الأفضل</h3>
 <p>دليل عملي لتطوير الذات وبناء عادات إيجابية، مع تمارين وتحدي 30 يوماً.</p>
 <div class="tag">كتاب إلكتروني PDF • اللغة العربية</div>
-<a class="btn" href="#contact">قريباً</a>
+<div class="tag" data-price>السعر يُعلن قريباً</div>
+<a class="btn" href="book.html">تفاصيل الكتاب</a>
 </div>
 </section>
-<section>
+<section class="promo">
+<a href="book.html"><img src="instagram.png" width="1080" height="1350" loading="lazy" alt="توقف عن التأجيل وابدأ بخطوة"></a>
+</section>
+<section id="about">
 <h2>من نحن؟</h2>
-<div class="about">
-<p>NEXORA مساحة رقمية تهدف إلى تقديم كتب وأدوات تساعدك على التعلم، اكتساب المعرفة، وتطوير نفسك خطوة بخطوة.</p>
-</div>
+<p class="center">NEXORA مساحة رقمية تهدف إلى تقديم كتب وأدوات تساعدك على التعلم، اكتساب المعرفة، وتطوير نفسك خطوة بخطوة.</p>
 </section>
 <section id="contact">
 <h2>تواصل معنا</h2>
-<p class="about">نحن نعمل على تجهيز تجربة شراء رقمية سهلة وآمنة. ترقبوا إطلاق المتجر قريباً!</p>
+<p class="center">نحن نعمل على تجهيز تجربة شراء رقمية سهلة وآمنة. ترقبوا إطلاق المتجر قريباً!</p>
+<div id="order"></div>
 </section>
+</main>
 <footer>
-<p>© 2026 NEXORA. All rights reserved.</p>
-<p>Read. Learn. Grow.</p>
+<p dir="ltr">© 2026 NEXORA. All rights reserved.</p>
+<p dir="ltr">Read. Learn. Grow.</p>
 </footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
